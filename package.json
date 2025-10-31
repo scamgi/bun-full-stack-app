@@ -1,8 +1,12 @@
 {
   "name": "bun-full-stack-app",
-  "module": "index.ts",
+  "module": "index.js",
   "type": "module",
   "private": true,
+  "scripts": {
+    "start": "bun run index.js",
+    "build": "bun build ./src/index.jsx --outdir ./public"
+  },
   "devDependencies": {
     "@types/bun": "latest",
     "@types/react": "^19.2.2",
